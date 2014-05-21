@@ -42,7 +42,8 @@ make
 
 ### Running without installing:
 
-```cd data
+```
+cd data
 ../build/src/citra_qt/citra-qt
 ```
 
