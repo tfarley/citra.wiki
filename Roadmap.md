@@ -31,3 +31,4 @@ here are lots of things to do... These are just one obvious ones before we have 
 - [x] Fix CMakeLists.txt and build/test on Linux: *bunnei*
 - [ ] Implement keyboard/gamepad library/window API for mapping user input: *TBD*
 - [ ] Implement disk IO API for abstracting loading/access of various bootable formats: *TBD*
+- [ ] Get Citra running files on OSX
