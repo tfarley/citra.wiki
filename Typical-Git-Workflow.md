@@ -1,5 +1,3 @@
-## Git Typical Workflow
-
 **Terminology**
 * `upstream`: Main project repo
 * `origin`: Forked project repo
