@@ -1,3 +1,5 @@
+This is a guide to a typical Git workflow with Citra. It covers forking from the main repository, creating a branch, keeping your branch up to date with the main repository, resolving conflicts, and merging back into the main repository. It's not meant to be a hard-and-fast set of rules. However, if you following something along these lines, you'll be less likely to piss people off.
+
 **Terminology**
 * `upstream`: Main project repository (https://github.com/citra-emu/citra)
 * `origin`: Your GitHub forked project repository (e.g. https://github.com/bunnei/citra)
