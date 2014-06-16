@@ -1,5 +1,5 @@
 * **I'd like to make a patch/develop/contribute to the project.**
- * That's awesome, contributions are welcome! Please start by forking the project, and then create a Pull Request when you're ready to submit your contribution. Once you've made some good contributions, we'll consider adding you as a collaborator. Please also review Coding Style. If you're not sure where to start, Roadmap is a good place to find ideas (or ask on IRC).
+ * That's awesome, contributions are welcome! Please start by forking the project, and then create a Pull Request when you're ready to submit your contribution. Once you've made some good contributions, we'll consider adding you as a collaborator. Please also review Coding Style. If you're not sure where to start, [[Roadmap]] is a good place to find ideas (or ask on IRC).
 * **I want to run Pokemon/Zelda/Mario/X/Y/Z, but I can't figure out how!**
  * Currently, no retail games/software will work on Citra, and that is not likely to change anytime soon. Check back in a few months/years.
 * **I'd like to be a beta tester, how can I help?**
