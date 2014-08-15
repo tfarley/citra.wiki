@@ -1,4 +1,4 @@
-There are lots of things to do... These are just one obvious ones before we have a more functional emulator :)
+There are lots of things to do...these are just some obvious ones before we can have a functional emulator!
 
 ### Debugger/GUI
 - [x] Integrate symbols into disassembler view: *mattvail*
