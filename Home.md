@@ -14,4 +14,4 @@ If you want to contribute please take a took at the [[Coding Style]], [[Roadmap]
 
 * __Windows__: [[Windows Build]]
 * __Linux__: [[Linux Build]]
-* __OSX__: [[OSX Build]]
+* __OS X__: [[OS X Build]]
