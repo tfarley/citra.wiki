@@ -38,3 +38,4 @@ There are lots of things to do...these are just some obvious ones before we can 
 ### Homebrew Emulation
 - [ ] Get [3DSCraft](https://github.com/smealum/3dscraft) running: *TBD*
 - [ ] Get [BlargSNES](https://github.com/StapleButter/blargSnes) running: *TBD*
+- [ ] Get [Smea's mic demo](https://github.com/smealum/ctrulib/tree/refactor/examples/mic) running: *TBD*
