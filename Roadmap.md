@@ -1,7 +1,7 @@
 There are lots of things to do...these are just some obvious ones before we can have a functional emulator!
 
 ### CLI
-- [ ] Implement proper argument parsing: *TBI*
+- [ ] Implement proper argument parsing: *TBD*
 - [ ] Implement tool for remapping input: *TBD*
 
 ### Debugger/GUI
