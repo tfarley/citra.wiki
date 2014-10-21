@@ -24,9 +24,8 @@ sudo make install
 ### Cloning Citra in Git:
 
 ```
-git clone https://github.com/citra-emu/citra
+git clone --recursive https://github.com/citra-emu/citra
 cd citra
-git submodule update --init
 ```
 
 ### Using CMake:
