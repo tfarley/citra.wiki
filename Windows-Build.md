@@ -15,9 +15,8 @@ For the debugger/Qt GUI, you'll need to install [Qt 5.3.1](http://qt-project.org
 ### Cloning Citra in Git:
 
 ```
-git clone https://github.com/citra-emu/citra.git
+git clone --recursive https://github.com/citra-emu/citra.git
 cd citra
-git submodule update --init
 ```
 
 ### Building
