@@ -10,6 +10,8 @@ It's appreciated if every single commit in a branch on its own compiles on all s
 * GitHub fork the project
 * Clone your GitHub fork locally
  * `git clone https://github.com/your-username/citra.git`
+* Grab the submodules
+ * `git submodule update --init --recursive`
 * Set your `upstream` to the main project repository
  * `git remote add upstream https://github.com/citra-emu/citra.git`
 * Set your Git identity configuration
