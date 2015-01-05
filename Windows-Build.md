@@ -21,7 +21,7 @@ cd citra
 ```
 Or with TortoiseGit
 ```
-After installing Right click and select Git Clone and enter this URL (https://github.com/citra-emu/citra)
+Right click and select Git Clone and enter URL https://github.com/citra-emu/citra
 ```
 ### Building
 * Open cmake-gui and point it to the Citra source code (the citra root directory, not the `src` sub-directory).
