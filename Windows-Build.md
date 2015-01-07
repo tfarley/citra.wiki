@@ -1,17 +1,17 @@
 ### Minimal Dependencies
 On Windows, all light-weight dependencies are automatically included within the "externals" folder. To build the minimalist Citra (no Qt debugger), you simply need to install:
 
-* **[Visual Studio 2013 Express (Windows Desktop)](http://www.microsoft.com/en-us/download/details.aspx?%0Aid=40787)** - NOTE: Must be the "Windows Desktop" one, as the "Windows" one requires Windows 8 / metro mode
+* **[Visual Studio 2013 Community](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx)** - NOTE: Make sure to install "Windows Desktop" support not Windows 8 / Metro.
 * **[CMake](http://www.cmake.org/cmake/resources/software.html)** - Used to generate Visual Studio project files.
 * **Git** - I recommend [msysgit](http://msysgit.github.io/). While installing it, you can tell it to include Git in your system path. (Choose the "Use Git from the Windows Command Prompt" option.) If you missed that, don't worry, you'll just have to manually tell CMake where your git executable is, since it's used to include version info into the built executable.
 
 ### Debugger Dependencies
-For the debugger/Qt GUI, you'll need to install [Qt 5.4](http://qt-project.org/downloads):
+For the debugger/Qt GUI, you'll need to install [Qt 5](http://qt-project.org/downloads):
 
 * Download the Qt Online installer and launch it. When asked which components to install, select the *msvc2013 OpenGL* version for the processor architecture of your choice. (Be careful to use the OpenGL versions, or Citra will fail to initialize.) You might also want to install Qt Designer if you plan on modifying Citra's user interface.
 * Optionally, set your `QTDIR` environment variable to the directory which contains the `bin`, `include` and `lib` folders. (e.g. `C:\Qt\5.4\msvc2013_64_opengl`) This will avoid the need to manually set them in CMake.
 * For running Citra builds, you'll need to have `icudt53.dll`, `icuin53.dll`, `icuuc53.dll`, `Qt5Core.dll`, `Qt5Gui.dll`, `Qt5OpenGL.dll` and `Qt5Widgets.dll` in either the application directory or in the system PATH. By default, those files are in `C:\Qt\5.4\msvc2013_64_opengl\bin`. For debug builds use the dlls with a 'd' appended to the name. (e.g. `Qt5Cored.dll`)
-* Debug builds may require a `platforms/qwindowsd.dll` in the application directory. It can be found in `C:\Qt\5.4\msvc2013_64_opengl\plugins\platforms`
+* You might also required a `platforms/qwindows.dll` in the application directory. It can be found in `C:\Qt\5.4\msvc2013_64_opengl\plugins\platforms`. For the debug version use `qwindowsd.dll`.
 
 ### Cloning Citra in Git:
 
@@ -25,7 +25,7 @@ cd citra
   * For the build directory, use a `build/` subdirectory inside the source directory or some other directory of your choice. (Tell CMake to create it.)
   * Click the "Configure" button and choose "Visual Studio 12 2013" or "Visual Studio 12 2013 Win64".
   * Check if CMake detected all libraries and paths correctly and, if necessary, make any adjustments and click "Configure" again.
-    * Qt 5.4 is known to fail at this step. Make sure you have 5.4.
+    * Qt 5.3 is known to fail at this step. Make sure you have at least 5.3.1.
   * Click "Generate" to create the project files.
 * Open the solution file (citra.sln) in Visual Studio 2013
   * Depending on which frontend (GLFW or Qt) you want to build or run, select "citra" or "citra-qt" in the Solution Explorer, right-click and "Set as StartUp Project".
