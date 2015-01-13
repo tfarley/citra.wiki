@@ -7,6 +7,9 @@ That's awesome, contributions are welcome! Please start by forking the project, 
 
 Currently, no retail games/software will work on Citra, and that is not likely to change anytime soon. Check back in a few months/years.
 
+#### I want to run backups of retail titles that I own, how can I do that?
+
+Refer to [[Decryption]]. 
 
 #### I'd like to be a beta tester, how can I help?
 
