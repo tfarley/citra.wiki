@@ -12,7 +12,7 @@ Once the Gateway Launcher opens up, there will be an option to dump a ROM from i
 
 ### Step 2: Generating Xorpads
 
-On your PC, download and compile [Decrypt9](https://github.com/archshift/Decrypt9). Run the `ncchinfo_gen.py` [python](https://www.python.org/downloads/release/python-279/) script with the path to your dumped game as the first argument. This will generate the `ncchinfo.bin` file, which you should place on your SD card. Create the `slot0x25KeyX.bin` file with a **hex editor**, and insert the 7.X KeyX (find it yourself) with a **hex editor**. Place this file on your SD card as well.
+On your PC, download and compile [Decrypt9](https://github.com/archshift/Decrypt9). Run the `ncchinfo_gen.py` [python](https://www.python.org/downloads/release/python-279/) script with the path to your dumped game as the first argument. This will generate the `ncchinfo.bin` file, which you should place on your SD card.
 
 Place the compiled Decrypt9 `Launcher.dat` on the root of your SD card, and navigate to http://dukesrg.no-ip.org/3ds/go in your 3DS browser. It will generate the required Xorpads for your game. This will take a while.
 
