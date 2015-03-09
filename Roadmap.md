@@ -1,1 +1,0 @@
-###Please refer to [this document](https://docs.google.com/document/d/1SWIop0uBI9IW8VGg97TAtoT_CHNoP42FzYmvG1F4QDA/) for an up-to-date TODO list. 
