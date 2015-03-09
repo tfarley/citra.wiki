@@ -2,7 +2,7 @@
 ### 1. Graphics Backend INI setting
 * Just a new string setting to choose between Software/OpenGL/D3D/...
 
-### 2. Basic implementation
+### 2. Core Implementation
 * OpenGL maintains one framebuffer
 * Triangles are sent to either Software or OpenGL renderer
 * OpenGL renders into its framebuffer and commits/reloads color/depth buffers from 3ds memory at critical points (swapbuffers/memfill/copy/...)
