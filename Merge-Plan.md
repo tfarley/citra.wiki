@@ -17,3 +17,7 @@
 * Maintain an OpenGL framebuffer for -each existing- 3ds framebuffer at enhanced resolution
 * For commits/reloads, downscale/upscale the framebuffer to work as normal
 * For commits to a screen framebuffer, also copy texture directly to OpenGL frontend screen texture, and circumvent the normal reload from framebuffer to that screen texture
+
+## Related But Non-Critical
+### 1. Divide by zero fix
+* Simple epsilon check for divide by zero in vertex shader interpreter to prevent corrupted colors - not sure if this is root cause though
